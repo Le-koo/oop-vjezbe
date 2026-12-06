@@ -25,8 +25,8 @@ public:
 	}
 
 	void print() const {
-		std::cout << name << " " << hp << std::endl;
-	}
+	std::cout << name << " (" << hp << ")" << std::endl;
+}
 
 	bool is_dead() const {
 		return hp <= 0;
@@ -48,7 +48,7 @@ public:
 	Bat() : Enemy("Bat", 15) {}
 
 	void take_damage(int d) override {
-		if (udarac % 2 == 1) {
+		if (udarac % 2 == 0) {
 			std::cout << "Bat izbjegne udarac" << std::endl;
 		}
 		else {
